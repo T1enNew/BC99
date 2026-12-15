@@ -1,0 +1,9 @@
+# macOS system files
+.DS_Store
+
+# Archives
+*.zip
+*.rar
+
+# Dependencies
+node_modules/
